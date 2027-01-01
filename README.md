@@ -60,7 +60,7 @@ For Claude Desktop, download `creative-workshop.mcpb` from the
 [latest release](https://github.com/imagine-art/CreativeWorkshop-for-Agents/releases/latest)
 and open it. Then give Claude a local file path and try a request from the [examples](#example-recipes).
 
-To verify the setup worked, restart Claude Desktop and ask: "What creative tools do you have?" You should see the CreativeWorkshop tools listed. If nothing appears, re-check the config file path and JSON syntax, then restart again.
+To verify the one-click `.mcpb` bundle install worked, restart Claude Desktop and ask Claude to search CreativeWorkshop for resize tools. You should see resize tools listed in the response.
 
 To connect Claude Code, Codex or another Model Context Protocol (MCP) client, follow the
 [local MCP server setup guide](interfaces/interface-mcp/README.md).
